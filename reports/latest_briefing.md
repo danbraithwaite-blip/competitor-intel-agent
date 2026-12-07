@@ -1,5 +1,5 @@
-# Competitive Intelligence Briefing — Nov 30, 2026
-*Generated at: 2026-11-30 21:02:08 | Powered by Gemini Intelligence Engine*
+# Competitive Intelligence Briefing — Dec 07, 2026
+*Generated at: 2026-12-07 21:36:47 | Powered by Gemini Intelligence Engine*
 
 ## Executive Summary
 - **Total Monitored Events:** 12
